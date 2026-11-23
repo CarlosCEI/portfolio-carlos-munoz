@@ -155,3 +155,277 @@ a {
   color: var(--dorado);
   text-transform: uppercase;
 }
+
+/* Títulos pequeños de sección. */
+.sobretitulo {
+  color: var(--dorado);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Portada. */
+.portada {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 48px;
+  padding: 64px 5%;
+  color: var(--blanco);
+  background-color: var(--azul-noche);
+}
+
+.portada-firma {
+  color: var(--dorado);
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+.portada h1 {
+  font-family: Georgia, serif;
+  font-size: 56px;
+  line-height: 1.1;
+}
+
+.portada h1 span {
+  display: block;
+  color: var(--dorado);
+}
+
+.portada-descripcion {
+  max-width: 620px;
+}
+
+.portada-acciones {
+  display: flex;
+  gap: 16px;
+  margin: 28px 0;
+}
+
+.boton-secundario {
+  color: var(--dorado);
+  background-color: var(--carbon);
+}
+
+.portada-valores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 0;
+  list-style: none;
+  color: var(--gris-azulado);
+  text-transform: uppercase;
+}
+
+/* Panel de identidad. */
+.panel-identidad {
+  padding: 24px;
+  color: var(--blanco);
+  background-color: var(--carbon);
+}
+
+.panel-identidad-encabezado,
+.panel-identidad-ubicacion {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--gris-azulado);
+  font-size: 12px;
+}
+
+.panel-identidad-grafica {
+  display: flex;
+  min-height: 360px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+  background-color: #0b0e10;
+  text-align: center;
+}
+
+.panel-identidad-monograma {
+  padding: 32px;
+  color: var(--dorado);
+  background-color: #1b1f20;
+  font-size: 32px;
+}
+
+.panel-identidad-nombre {
+  color: var(--dorado);
+  font-family: Georgia, serif;
+  text-transform: uppercase;
+}
+
+.panel-identidad-datos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.panel-identidad-datos div {
+  padding: 12px;
+  background-color: #1b1f20;
+}
+
+.panel-identidad-datos h2 {
+  color: var(--dorado);
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+/* Especialidades técnicas. */
+.especialidades {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 5%;
+  color: var(--blanco);
+  background-color: var(--carbon);
+}
+
+.especialidades-lista {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.especialidad {
+  padding: 16px;
+  background-color: #1b1f20;
+}
+
+.especialidad h3,
+.especialidad p {
+  margin: 0;
+}
+
+.especialidad p {
+  color: var(--gris-azulado);
+}
+
+/* Experiencia profesional. */
+.experiencia-resumen {
+  padding: 56px 5%;
+  background-color: var(--linea);
+}
+
+.seccion-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 28px;
+}
+
+.seccion-encabezado h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 40px;
+}
+
+.seccion-descripcion {
+  max-width: 440px;
+}
+
+.experiencia-tarjeta {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  padding: 40px;
+  background-color: #cbd5e1;
+}
+
+.experiencia-empresa,
+.experiencia-descripcion,
+.experiencia-area {
+  padding: 20px;
+  background-color: var(--blanco);
+}
+
+.experiencia-empresa {
+  background-color: transparent;
+}
+
+.experiencia-areas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.experiencia-pie {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+/* Proyectos de la portada. */
+.proyectos-resumen {
+  padding: 56px 5%;
+  color: var(--blanco);
+  background-color: var(--carbon);
+}
+
+.proyectos-resumen .proyectos-lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.tarjeta-proyecto {
+  background-color: #1b1f20;
+}
+
+.tarjeta-proyecto-encabezado {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background-color: #25292a;
+}
+
+.proyecto-imagen-pendiente {
+  display: flex;
+  min-height: 200px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 16px;
+  background-color: #0b0e10;
+  text-align: center;
+}
+
+.tarjeta-proyecto-contenido {
+  padding: 20px;
+}
+
+.proyecto-categoria,
+.proyecto-estado {
+  color: var(--dorado);
+  text-transform: uppercase;
+}
+
+.proyecto-tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.proyecto-tecnologias li {
+  padding: 6px 10px;
+  background-color: #25292a;
+}
+
+.proyectos-pie {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 32px;
+}
