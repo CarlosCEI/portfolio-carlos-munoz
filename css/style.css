@@ -429,3 +429,118 @@ a {
   gap: 20px;
   margin-top: 32px;
 }
+
+/* Portada de Sobre mí. */
+.sobre-mi-portada {
+  padding: 64px 5%;
+  color: var(--blanco);
+  background-color: var(--azul-noche);
+}
+
+.sobre-mi-portada h1 {
+  font-family: Georgia, serif;
+  font-size: 56px;
+  line-height: 1.1;
+}
+
+.sobre-mi-portada-resumen {
+  max-width: 700px;
+}
+
+/* Perfil profesional. */
+.perfil {
+  padding: 56px 5%;
+}
+
+.perfil-contenido {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 1100px;
+}
+
+/* Trayectoria profesional. */
+.trayectoria {
+  padding: 56px 5%;
+  background-color: var(--linea);
+}
+
+.experiencia {
+  padding: 32px;
+  background-color: #cbd5e1;
+}
+
+/* Coloca el puesto y las fechas en la misma línea. */
+.experiencia-encabezado {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Evita que esta clase herede el estilo de la tarjeta del inicio. */
+.trayectoria .experiencia-empresa {
+  padding: 0;
+  color: var(--dorado);
+  background-color: transparent;
+}
+
+.experiencia-periodo,
+.formacion-periodo {
+  color: var(--gris-azulado);
+}
+
+/* Formación académica. */
+.formacion,
+.competencias,
+.idiomas {
+  padding: 56px 5%;
+}
+
+.formacion-lista {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.formacion-item,
+.competencia {
+  padding: 20px;
+  background-color: var(--blanco);
+}
+
+/* Competencias personales. */
+.competencias-rejilla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.competencia {
+  border-left: 4px solid var(--dorado);
+}
+
+/* Idiomas. */
+.idiomas-lista {
+  max-width: 700px;
+  padding: 0;
+  list-style: none;
+}
+
+.idiomas-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--linea);
+}
+
+/* Enlace final a contacto. */
+.llamada-contacto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 40px 5%;
+  color: var(--blanco);
+  background-color: var(--azul-noche);
+}
