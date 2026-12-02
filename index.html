@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Cabecera principal y navegación del portfolio. -->
+<!-- Cabecera principal y navegación del portfolio. -->
   <header class="cabecera">
     <a class="marca" href="index.html" aria-label="Carlos Muñoz Aceituno, página de inicio">
       <span class="marca-monograma" aria-hidden="true">CMA</span>
@@ -22,18 +22,15 @@
     </a>
 
     <nav class="navegacion" aria-label="Navegación principal">
-      <a href="index.html" aria-current="page">Inicio</a>
-      <a href="sobre-mi.html">Sobre mí</a>
-      <a href="proyectos.html">Proyectos</a>
-      <a href="contacto.html">Contacto</a>
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="sobre-mi.html">Sobre mí</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
     </nav>
 
     <a class="boton boton-principal" href="contacto.html">Hablemos</a>
-
-    <!-- Icono decorativo del perfil; se representará con CSS. -->
-    <a class="perfil-enlace" href="sobre-mi.html" aria-label="Ver mi perfil">
-      <span class="perfil-icono" aria-hidden="true"></span>
-    </a>
   </header>
 
   <main>
@@ -70,10 +67,7 @@
         </ul>
       </div>
 
-      <aside
-        class="panel-identidad"
-        aria-label="Monograma CMA y nombre de Carlos Muñoz Aceituno"
-      >
+      <aside class="panel-identidad" aria-label="Monograma CMA y nombre de Carlos Muñoz Aceituno">
         <div class="panel-identidad-encabezado">
           <p>Atelier // CMA-01</p>
           <p>SYS.READY // 2025</p>
@@ -176,26 +170,15 @@
           <div class="experiencia-areas">
             <article class="experiencia-area">
               <h4>Núcleo C# / .NET</h4>
-              <p>
-                Refactorización e implementación de rutinas seguras para
-                transmisión de vídeo.
-              </p>
+              <p>Refactorización e implementación de rutinas seguras para transmisión de vídeo.</p>
             </article>
-
             <article class="experiencia-area">
               <h4>Validación de hardware</h4>
-              <p>
-                Testeo exhaustivo en bancos de prueba de cámaras y
-                controladores industriales.
-              </p>
+              <p>Testeo exhaustivo en bancos de prueba de cámaras y controladores industriales.</p>
             </article>
-
             <article class="experiencia-area">
               <h4>Pruebas funcionales</h4>
-              <p>
-                Protocolos metódicos de verificación frente a pérdidas de
-                conexión y estrés crítico.
-              </p>
+              <p>Protocolos metódicos de verificación frente a pérdidas de conexión y estrés crítico.</p>
             </article>
           </div>
 
@@ -218,9 +201,8 @@
           <h2 id="titulo-proyectos">Proyectos en desarrollo y portafolio</h2>
         </div>
         <p class="seccion-descripcion">
-          Estructura de catalogación de obras de software. Espacios de trabajo
-          arquitectónicos preparados para documentación de código e
-          implementaciones en curso.
+          Estructura de catalogación de proyectos de software para documentar
+          su implementación, arquitectura y metodología.
         </p>
       </div>
 
@@ -230,27 +212,15 @@
             <p>ARCH // 01</p>
             <p class="proyecto-estado">En desarrollo</p>
           </div>
-
           <div class="proyecto-imagen-pendiente">
             <span class="proyecto-icono" aria-hidden="true">◇</span>
-            <p>[Añadir proyecto real]</p>
-            <p>Espacio para captura / blueprint</p>
+            <p>Proyecto en preparación</p>
+            <p>Espacio para captura o imagen</p>
           </div>
-
           <div class="tarjeta-proyecto-contenido">
-            <p class="proyecto-categoria">Categoría pendiente</p>
-            <h3>[Añadir proyecto real]</h3>
-            <p>
-              Espacio reservado para la documentación de implementación,
-              decisiones de diseño de software, alcance arquitectónico y
-              metodología aplicada.
-            </p>
-
-            <ul class="proyecto-tecnologias" aria-label="Tecnologías del proyecto">
-              <li>Tecnología 1</li>
-              <li>Tecnología 2</li>
-              <li>Tecnología 3</li>
-            </ul>
+            <p class="proyecto-categoria">Proyecto académico</p>
+            <h3>Próximamente</h3>
+            <p>En esta tarjeta añadiré un proyecto real cuando esté preparado para documentarlo.</p>
           </div>
         </article>
 
@@ -259,27 +229,15 @@
             <p>ARCH // 02</p>
             <p class="proyecto-estado">En desarrollo</p>
           </div>
-
           <div class="proyecto-imagen-pendiente">
             <span class="proyecto-icono" aria-hidden="true">◇</span>
-            <p>[Añadir proyecto real]</p>
-            <p>Espacio para captura / blueprint</p>
+            <p>Proyecto en preparación</p>
+            <p>Espacio para captura o imagen</p>
           </div>
-
           <div class="tarjeta-proyecto-contenido">
-            <p class="proyecto-categoria">Categoría pendiente</p>
-            <h3>[Añadir proyecto real]</h3>
-            <p>
-              Espacio reservado para la documentación de implementación,
-              decisiones de diseño de software, alcance arquitectónico y
-              metodología aplicada.
-            </p>
-
-            <ul class="proyecto-tecnologias" aria-label="Tecnologías del proyecto">
-              <li>Tecnología 1</li>
-              <li>Tecnología 2</li>
-              <li>Tecnología 3</li>
-            </ul>
+            <p class="proyecto-categoria">Proyecto académico</p>
+            <h3>Próximamente</h3>
+            <p>En esta tarjeta añadiré un proyecto real cuando esté preparado para documentarlo.</p>
           </div>
         </article>
 
@@ -288,33 +246,21 @@
             <p>ARCH // 03</p>
             <p class="proyecto-estado">En desarrollo</p>
           </div>
-
           <div class="proyecto-imagen-pendiente">
             <span class="proyecto-icono" aria-hidden="true">◇</span>
-            <p>[Añadir proyecto real]</p>
-            <p>Espacio para captura / blueprint</p>
+            <p>Proyecto en preparación</p>
+            <p>Espacio para captura o imagen</p>
           </div>
-
           <div class="tarjeta-proyecto-contenido">
-            <p class="proyecto-categoria">Categoría pendiente</p>
-            <h3>[Añadir proyecto real]</h3>
-            <p>
-              Espacio reservado para la documentación de implementación,
-              decisiones de diseño de software, alcance arquitectónico y
-              metodología aplicada.
-            </p>
-
-            <ul class="proyecto-tecnologias" aria-label="Tecnologías del proyecto">
-              <li>Tecnología 1</li>
-              <li>Tecnología 2</li>
-              <li>Tecnología 3</li>
-            </ul>
+            <p class="proyecto-categoria">Proyecto académico</p>
+            <h3>Próximamente</h3>
+            <p>En esta tarjeta añadiré un proyecto real cuando esté preparado para documentarlo.</p>
           </div>
         </article>
       </div>
 
       <div class="proyectos-pie">
-        <p>Estructura de catálogo transparente · Cero simulaciones</p>
+        <p>Proyectos reales · Documentación transparente</p>
         <a class="boton boton-secundario" href="proyectos.html">
           Explorar todos los proyectos <span aria-hidden="true">→</span>
         </a>
@@ -326,9 +272,7 @@
   <footer class="pie">
     <div class="pie-identidad">
       <a class="pie-nombre" href="index.html">Carlos Muñoz Aceituno</a>
-      <p class="pie-especialidad">
-        Despacho digital &amp; architectural engineering
-      </p>
+      <p class="pie-especialidad">Despacho digital &amp; architectural engineering</p>
       <p>
         Práctica de ingeniería de software Full Stack e inteligencia artificial.
         Rigor formal, artesanía algorítmica y sobriedad tecnológica.
@@ -337,18 +281,18 @@
 
     <nav class="pie-navegacion" aria-label="Navegación del pie de página">
       <h2>Navegación</h2>
-      <a href="index.html">Inicio</a>
-      <a href="sobre-mi.html">Sobre mí</a>
-      <a href="proyectos.html">Proyectos &amp; Sistemas</a>
-      <a href="contacto.html">Contacto &amp; Consultoría</a>
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="sobre-mi.html">Sobre mí</a></li>
+        <li><a href="proyectos.html">Proyectos &amp; Sistemas</a></li>
+        <li><a href="contacto.html">Contacto &amp; Consultoría</a></li>
+      </ul>
     </nav>
 
     <div class="pie-contacto">
       <h2>Despacho directo</h2>
       <a href="mailto:camunozac@gmail.com">camunozac@gmail.com</a>
       <p>Madrid — Remoto internacional</p>
-
-      <!-- Añadir los enlaces definitivos cuando estén confirmados. -->
       <div class="pie-enlaces-pendientes">
         <span>LinkedIn Perfil</span>
         <span aria-hidden="true">/</span>
