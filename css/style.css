@@ -101,6 +101,11 @@ img {
   display: block;
   color: var(--gris-azulado);
   white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.navegacion a:hover {
+  color: var(--dorado);
 }
 
 .navegacion a[aria-current="page"] {
@@ -111,6 +116,7 @@ img {
 .boton {
   display: inline-block;
   padding: 0.75rem 1.25rem;
+  transition: transform 0.3s ease;
 }
 
 .boton-principal {
@@ -122,6 +128,11 @@ img {
 .boton-secundario {
   color: var(--dorado);
   background-color: var(--carbon);
+}
+
+/* Efecto al pasar el ratón por los botones. */
+.boton:hover {
+  transform: scale(1.03);
 }
 
 /* Icono de perfil de la portada. */
@@ -205,6 +216,11 @@ img {
 
 .pie-navegacion a {
   color: var(--gris-azulado);
+  transition: color 0.3s ease;
+}
+
+.pie-navegacion a:hover {
+  color: var(--dorado);
 }
 
 .pie-contacto a,
@@ -315,6 +331,11 @@ img {
   padding: 1.5rem;
   color: var(--blanco);
   background-color: var(--carbon);
+  transition: transform 0.3s ease;
+}
+
+.panel-identidad:hover {
+  transform: scale(1.02);
 }
 
 .panel-identidad-encabezado,
@@ -486,6 +507,11 @@ img {
 .tarjeta-proyecto {
   min-width: 0;
   background-color: var(--panel-medio);
+  transition: transform 0.3s ease;
+}
+
+.tarjeta-proyecto:hover {
+  transform: translateY(-0.25rem);
 }
 
 .tarjeta-proyecto-encabezado {
