@@ -827,3 +827,14 @@ img {
     flex-direction: column;
   }
 }
+
+/* Ajuste del título en pantallas de hasta 320 px. */
+@media (max-width: 320px) {
+  .portada-contenido {
+    min-width: 0;
+  }
+
+  .portada h1 {
+    font-size: 2.25rem;
+  }
+}
