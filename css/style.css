@@ -709,7 +709,7 @@ img {
 }
 
 /* Ajustes para tablet. */
-@media (max-width: 56.25rem) {
+@media (max-width: 900px) {
   .cabecera {
     grid-template-columns: 1fr auto;
     gap: 1rem;
@@ -764,7 +764,7 @@ img {
 }
 
 /* Ajustes para móvil. */
-@media (max-width: 37.5rem) {
+@media (max-width: 600px) {
   .cabecera {
     padding: 1rem 5%;
   }
