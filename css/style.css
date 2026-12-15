@@ -862,3 +862,43 @@ img {
     font-size: 2.25rem;
   }
 }
+
+/* El botón solo se muestra en móvil. */
+.menu-boton {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .menu-boton {
+    display: block;
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: start;
+    padding: 0.5rem 0.75rem;
+    color: var(--blanco);
+    background-color: var(--carbon);
+    border: 0.0625rem solid var(--dorado);
+    cursor: pointer;
+  }
+
+  .navegacion {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    width: 100%;
+  }
+
+  .navegacion ul {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navegacion-abierta ul {
+    display: flex;
+  }
+
+  .cabecera > .boton-principal {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
