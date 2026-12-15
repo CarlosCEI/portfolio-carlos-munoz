@@ -902,3 +902,58 @@ img {
     grid-row: 2;
   }
 }
+
+/* Slider de proyectos. */
+.slider-proyectos {
+  grid-column: 1 / -1;
+}
+
+.slider-proyectos-contenedor {
+  display: grid;
+}
+
+.slider-proyecto {
+  grid-column: 1;
+  grid-row: 1;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.slider-proyecto.isVisible {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.slider-proyectos-controles {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.slider-proyectos-puntos {
+  display: flex;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.slider-proyectos-anterior,
+.slider-proyectos-siguiente,
+.slider-proyectos-punto {
+  padding: 0.5rem 0.75rem;
+  color: var(--dorado);
+  background-color: var(--panel-medio);
+  border: 0.0625rem solid var(--dorado);
+  cursor: pointer;
+}
+
+.slider-proyectos-punto.isActive {
+  color: var(--azul-noche);
+  background-color: var(--dorado);
+}

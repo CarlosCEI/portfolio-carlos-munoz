@@ -23,6 +23,7 @@
   <link rel="icon" type="image/svg+xml" href="svg/favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/menu.js" defer></script>
+  <script src="js/slider-proyectos.js" defer></script>
 </head>
 <body>
   <!-- Cabecera común con la identidad y la navegación del portfolio. -->
@@ -73,76 +74,131 @@
         </p>
       </div>
 
-      <article class="tarjeta-proyecto">
-        <div class="tarjeta-proyecto-encabezado">
-          <p>PROYECTO // 01</p>
-          <p class="proyecto-estado">Web gastronómica</p>
-        </div>
-        <div class="proyecto-imagen-pendiente">
-          <span class="proyecto-icono" aria-hidden="true">◇</span>
-          <p>UMAMI</p>
-          <p>Alta cocina sensorial</p>
-        </div>
-        <div class="tarjeta-proyecto-contenido">
-          <p class="proyecto-categoria">Restaurante digital</p>
-          <h3>UMAMI</h3>
-          <p>
-            Desarrollé una web multipágina para presentar un restaurante de fusión
-            japonesa y mediterránea. Su objetivo es reunir la experiencia del
-            restaurante en un único sitio web.
-          </p>
-          <p>
-            Incluye una carta con búsqueda y filtros, un simulador de cuenta,
-            reservas con almacenamiento local, un panel de gestión y cambio de idioma.
-          </p>
-          <p><strong>Aportación:</strong> diseño y desarrollo de la estructura, los estilos y las interacciones del sitio.</p>
-          <ul class="proyecto-tecnologias">
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>JavaScript</li>
-          </ul>
-          <div class="proyecto-enlaces">
-            <a class="boton boton-secundario" href="https://github.com/CarlosCEI/umami" target="_blank" rel="noopener noreferrer">Ver repositorio</a>
-            <a class="boton boton-principal" href="https://carloscei.github.io/umami/" target="_blank" rel="noopener noreferrer">Ver demo</a>
-          </div>
-        </div>
-      </article>
+      <!-- Slider manual para recorrer los proyectos. -->
+      <div class="slider-proyectos">
+        <div class="slider-proyectos-contenedor">
+          <article class="tarjeta-proyecto slider-proyecto isVisible"
+            aria-label="Proyecto 1 de 2"
+            aria-hidden="false">
+            <div class="tarjeta-proyecto-encabezado">
+              <p>PROYECTO // 01</p>
+              <p class="proyecto-estado">Web gastronómica</p>
+            </div>
 
-      <article class="tarjeta-proyecto">
-        <div class="tarjeta-proyecto-encabezado">
-          <p>PROYECTO // 02</p>
-          <p class="proyecto-estado">Dashboard económico</p>
+            <div class="proyecto-imagen-pendiente">
+              <span class="proyecto-icono" aria-hidden="true">◇</span>
+              <p>UMAMI</p>
+              <p>Alta cocina sensorial</p>
+            </div>
+
+            <div class="tarjeta-proyecto-contenido">
+              <p class="proyecto-categoria">Restaurante digital</p>
+              <h3>UMAMI</h3>
+              <p>
+                Desarrollé una web multipágina para presentar un restaurante de fusión
+                japonesa y mediterránea. Su objetivo es reunir la experiencia del
+                restaurante en un único sitio web.
+              </p>
+              <p>
+                Incluye una carta con búsqueda y filtros, un simulador de cuenta,
+                reservas con almacenamiento local, un panel de gestión y cambio de idioma.
+              </p>
+              <p>
+                <strong>Aportación:</strong> diseño y desarrollo de la estructura,
+                los estilos y las interacciones del sitio.
+              </p>
+
+              <ul class="proyecto-tecnologias">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="proyecto-enlaces">
+                <a class="boton boton-secundario"
+                  href="https://github.com/CarlosCEI/umami"
+                  target="_blank"
+                  rel="noopener noreferrer">Ver repositorio</a>
+                <a class="boton boton-principal"
+                  href="https://carloscei.github.io/umami/"
+                  target="_blank"
+                  rel="noopener noreferrer">Ver demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta-proyecto slider-proyecto"
+            aria-label="Proyecto 2 de 2"
+            aria-hidden="true">
+            <div class="tarjeta-proyecto-encabezado">
+              <p>PROYECTO // 02</p>
+              <p class="proyecto-estado">Dashboard económico</p>
+            </div>
+
+            <div class="proyecto-imagen-pendiente">
+              <span class="proyecto-icono" aria-hidden="true">◇</span>
+              <p>EUROSTAT</p>
+              <p>Nexus · Datos europeos</p>
+            </div>
+
+            <div class="tarjeta-proyecto-contenido">
+              <p class="proyecto-categoria">Análisis económico</p>
+              <h3>Eurostat Nexus</h3>
+              <p>
+                Desarrollé una aplicación multipágina para consultar y comparar
+                información económica de países europeos. Reúne datos sobre economía,
+                comercio, sectores industriales, divisas y deuda soberana.
+              </p>
+              <p>
+                El proyecto incluye un panel general con mapa SVG interactivo,
+                visualizaciones, filtros y herramientas de simulación, además de vistas
+                específicas para países, comercio, sectores y divisas.
+              </p>
+              <p>
+                <strong>Aportación:</strong> desarrollo de la estructura multipágina,
+                la presentación visual y las funciones interactivas.
+              </p>
+
+              <ul class="proyecto-tecnologias">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="proyecto-enlaces">
+                <a class="boton boton-secundario"
+                  href="https://github.com/CarlosCEI/eurostat-nexus"
+                  target="_blank"
+                  rel="noopener noreferrer">Ver repositorio</a>
+                <a class="boton boton-principal"
+                  href="https://carloscei.github.io/eurostat-nexus/"
+                  target="_blank"
+                  rel="noopener noreferrer">Ver demo</a>
+              </div>
+            </div>
+          </article>
         </div>
-        <div class="proyecto-imagen-pendiente">
-          <span class="proyecto-icono" aria-hidden="true">◇</span>
-          <p>EUROSTAT</p>
-          <p>Nexus · Datos europeos</p>
-        </div>
-        <div class="tarjeta-proyecto-contenido">
-          <p class="proyecto-categoria">Análisis económico</p>
-          <h3>Eurostat Nexus</h3>
-          <p>
-            Desarrollé una aplicación multipágina para consultar y comparar
-            información económica de países europeos. Reúne datos sobre economía,
-            comercio, sectores industriales, divisas y deuda soberana.
-          </p>
-          <p>
-            El proyecto incluye un panel general con mapa SVG interactivo,
-            visualizaciones, filtros y herramientas de simulación, además de vistas
-            específicas para países, comercio, sectores y divisas.
-          </p>
-          <p><strong>Aportación:</strong> desarrollo de la estructura multipágina, la presentación visual y las funciones interactivas.</p>
-          <ul class="proyecto-tecnologias">
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>JavaScript</li>
+
+        <div class="slider-proyectos-controles">
+          <button class="slider-proyectos-anterior" type="button">Anterior</button>
+
+          <ul class="slider-proyectos-puntos" aria-label="Elegir proyecto">
+            <li>
+              <button class="slider-proyectos-punto isActive"
+                type="button"
+                aria-label="Mostrar proyecto UMAMI"
+                aria-current="true">1</button>
+            </li>
+            <li>
+              <button class="slider-proyectos-punto"
+                type="button"
+                aria-label="Mostrar proyecto Eurostat Nexus">2</button>
+            </li>
           </ul>
-          <div class="proyecto-enlaces">
-            <a class="boton boton-secundario" href="https://github.com/CarlosCEI/eurostat-nexus" target="_blank" rel="noopener noreferrer">Ver repositorio</a>
-            <a class="boton boton-principal" href="https://carloscei.github.io/eurostat-nexus/" target="_blank" rel="noopener noreferrer">Ver demo</a>
-          </div>
+
+          <button class="slider-proyectos-siguiente" type="button">Siguiente</button>
         </div>
-      </article>
+      </div>
     </section>
 
     <!-- Enlace final a la página de contacto. -->
