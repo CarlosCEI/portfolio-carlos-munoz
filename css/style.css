@@ -787,12 +787,8 @@ img {
   }
 }
 
-/* Ajustes para móvil. */
+/* Ajustes generales para móvil. */
 @media (max-width: 600px) {
-  .cabecera {
-    padding: 1rem 5%;
-  }
-
   .navegacion ul {
     justify-content: center;
     gap: 0.75rem 1rem;
@@ -867,17 +863,44 @@ img {
   }
 }
 
-/* El botón solo se muestra en móvil. */
+/* Cabecera compacta y menú desplegable en móvil. */
 .menu-boton {
   display: none;
 }
 
 @media (max-width: 600px) {
+  .cabecera {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.75rem;
+    padding: 1rem 5%;
+  }
+
+  .marca {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+  }
+
+  .marca-monograma {
+    width: 3rem;
+    height: 3rem;
+    flex-shrink: 0;
+  }
+
+  .marca-nombre small {
+    display: none;
+  }
+
+  .marca-nombre strong {
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
   .menu-boton {
     display: block;
-    grid-column: 1;
-    grid-row: 2;
-    justify-self: start;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
     padding: 0.5rem 0.75rem;
     color: var(--blanco);
     background-color: var(--carbon);
@@ -887,7 +910,7 @@ img {
 
   .navegacion {
     grid-column: 1 / -1;
-    grid-row: 3;
+    grid-row: 2;
     width: 100%;
   }
 
@@ -902,8 +925,14 @@ img {
   }
 
   .cabecera > .boton-principal {
-    grid-column: 2;
-    grid-row: 2;
+    display: none;
+  }
+}
+
+/* En pantallas muy estrechas, se muestra solo el monograma. */
+@media (max-width: 360px) {
+  .marca-nombre {
+    display: none;
   }
 }
 
@@ -961,4 +990,3 @@ img {
   color: var(--azul-noche);
   background-color: var(--dorado);
 }
-
