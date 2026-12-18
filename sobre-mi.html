@@ -23,6 +23,7 @@
   <link rel="icon" type="image/svg+xml" href="svg/favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/menu.js" defer></script>
+  <script src="js/acordeon.js" defer></script>
 </head>
 <body>
   <!-- Cabecera común con la identidad y la navegación del portfolio. -->
@@ -110,11 +111,22 @@
           videovigilancia y seguridad utilizando C# y la plataforma .NET.
         </p>
 
-        <ul class="experiencia-tareas">
-          <li>Realicé pruebas funcionales y tareas de depuración en aplicaciones críticas.</li>
-          <li>Colaboré en la integración y validación de componentes de hardware en entornos de producción simulados.</li>
-          <li>Contribuí a mantener la calidad y el rendimiento del software.</li>
-        </ul>
+        <button
+          class="acordeon-boton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="detalle-trayectoria"
+        >
+          Mostrar u ocultar tareas
+        </button>
+
+        <div class="acordeon-contenido" id="detalle-trayectoria" hidden>
+          <ul class="experiencia-tareas">
+            <li>Realicé pruebas funcionales y tareas de depuración en aplicaciones críticas.</li>
+            <li>Colaboré en la integración y validación de componentes de hardware en entornos de producción simulados.</li>
+            <li>Contribuí a mantener la calidad y el rendimiento del software.</li>
+          </ul>
+        </div>
       </article>
     </section>
 

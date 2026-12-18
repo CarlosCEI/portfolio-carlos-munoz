@@ -990,3 +990,26 @@ img {
   color: var(--azul-noche);
   background-color: var(--dorado);
 }
+
+/* Botón y contenido del acordeón de trayectoria. */
+.acordeon-boton {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border: 0.0625rem solid var(--dorado-contraste);
+  color: var(--texto);
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.acordeon-boton:hover {
+  background-color: var(--azul-claro);
+}
+
+.acordeon-boton:focus-visible {
+  outline: 0.125rem solid var(--dorado-contraste);
+  outline-offset: 0.125rem;
+}
+
+.acordeon-contenido[hidden] {
+  display: none;
+}
