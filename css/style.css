@@ -523,15 +523,19 @@ img {
   background-color: var(--panel-claro);
 }
 
-.proyecto-imagen-pendiente {
-  display: flex;
-  min-height: 12.5rem;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+/* Imagen de cada proyecto. */
+.proyecto-imagen {
+  display: block;
   margin: 1rem;
+  overflow: hidden;
   background-color: var(--panel-oscuro);
-  text-align: center;
+}
+
+.proyecto-imagen img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
 .tarjeta-proyecto-contenido {
@@ -957,3 +961,4 @@ img {
   color: var(--azul-noche);
   background-color: var(--dorado);
 }
+
